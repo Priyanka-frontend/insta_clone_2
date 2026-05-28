@@ -1,0 +1,31 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="instaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#feda75"/>
+      <stop offset="25%" stop-color="#fa7e1e"/>
+      <stop offset="50%" stop-color="#d62976"/>
+      <stop offset="75%" stop-color="#962fbf"/>
+      <stop offset="100%" stop-color="#4f5bd5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Story Ring -->
+  <circle
+    cx="60"
+    cy="60"
+    r="52"
+    fill="none"
+    stroke="url(#instaGradient)"
+    stroke-width="10"
+  />
+
+  <!-- Inner Circle -->
+  <circle
+    cx="60"
+    cy="60"
+    r="38"
+    fill="#ffffff"
+  />
+
+</svg>
